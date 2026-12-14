@@ -1,4 +1,4 @@
-# Regression
+# Regression.
 
 A comprehensive collection of Jupyter Notebooks, datasets, and study notes covering core **Regression Algorithms** in Machine Learning—from **Simple and Multiple Linear Regression** to **Polynomial Regression** and **Regularization techniques (Ridge & Lasso)**.
 
